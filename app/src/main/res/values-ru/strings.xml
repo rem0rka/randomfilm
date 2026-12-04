@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Случайный фильм</string>
+    <string name="btn_next">Показать случайный фильм</string>
+    <string name="btn_reset">Сброс</string>
+    <string name="hint_start">Нажмите на кнопку</string>
+    <string name="no_more_films">Фильмы закончились! Нажмите «Сброс», чтобы начать сначала.</string>
+    <string name="list_reset">Список сброшен</string>
+
+    <string-array name="films">
+        <item>Побег из Шоушенка</item>
+        <item>Крёстный отец</item>
+        <item>Тёмный рыцарь</item>
+        <item>Криминальное чтиво</item>
+        <item>Форрест Гамп</item>
+        <item>Зелёная миля</item>
+        <item>Бойцовский клуб</item>
+        <item>Матрица</item>
+        <item>Интерстеллар</item>
+        <item>Шоу Трумана</item>
+        <item>Однажды в... Голливуде</item>
+    </string-array>
+</resources>

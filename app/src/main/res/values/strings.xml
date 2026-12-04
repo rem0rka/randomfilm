@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Random Film</string>
+    <string name="btn_next">Show random film</string>
+    <string name="btn_reset">Reset</string>
+    <string name="hint_start">Press the button</string>
+    <string name="no_more_films">No more films! Press Reset to start over.</string>
+    <string name="list_reset">The list has been reset</string>
+
+    <string-array name="films">
+        <item>The Shawshank Redemption</item>
+        <item>The Godfather</item>
+        <item>The Dark Knight</item>
+        <item>Pulp Fiction</item>
+        <item>Forrest Gump</item>
+        <item>The Green Mile</item>
+        <item>Fight Club</item>
+        <item>The Matrix</item>
+        <item>Interstellar</item>
+        <item>The Truman Show</item>
+        <item>Once Upon a Time... in Hollywood</item>
+    </string-array>
+</resources>
